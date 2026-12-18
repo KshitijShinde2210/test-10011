@@ -1,0 +1,9 @@
+1. Open the assignment chart.
+2. Select Week 1 and record D01-D06.
+3. Select Week 2 and record D07-D12.
+4. Click each date to reveal its exact revenue.
+5. Store values as whole-dollar integers.
+6. Publish report.json, README.md and extract.txt
+   in the same GitHub commit.
+7. Submit the public report.json permalink
+   containing the full commit SHA.
